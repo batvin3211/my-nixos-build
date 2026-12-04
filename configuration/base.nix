@@ -165,7 +165,6 @@
       topgrade
       appimage-run
       gearlever
-      vaults
       varia
       # cosmic DE
       cosmic-ext-tweaks
