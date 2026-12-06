@@ -3,6 +3,9 @@
   imports =
     [ # Include the results of the hardware scan.
       ./base.nix
+      ## uncomment option with your hardware
+      #"${builtins.fetchGit { url = "https://github.com/NixOS/nixos-hardware.git"; }}/lenovo/thinkpad/t480s"
+      #"${builtins.fetchGit { url = "https://github.com/NixOS/nixos-hardware.git"; }}/apple/macmini"
     ];
   # Change hostname
   networking.hostName = "nixos"; # Define your hostname.
